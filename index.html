@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>TING TING | 婷婷·形象纪实</title>
+    <style>
+        :root {
+            --title-color: #2c2c2c;
+            --text-color: #555;
+            --accent-color: #9a7d64; /* 优雅的木质色调，呼应茶文化 */
+            --bg-color: #ffffff;
+        }
+        body {
+            margin: 0;
+            background-color: var(--bg-color);
+            font-family: "PingFang SC", "Hiragino Sans GB", "STSong", serif;
+            color: var(--title-color);
+        }
+        /* 封面 */
+        .cover {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(to bottom, #fff, #f9f7f5);
+        }
+        .cover h1 {
+            font-size: 38px;
+            font-weight: 200;
+            letter-spacing: 12px;
+            margin: 0;
+            color: var(--title-color);
+        }
+        .cover .subtitle {
+            font-size: 14px;
+            letter-spacing: 5px;
+            color: var(--accent-color);
+            margin-top: 20px;
+            font-weight: 300;
+        }
+        /* 内容排版 */
+        .magazine-page {
+            padding: 20px 0;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .item {
+            margin-bottom: 100px;
+            padding: 0 25px;
+        }
+        .image-container {
+            width: 100%;
+            border-radius: 2px;
+            overflow: hidden;
+            box-shadow: 0 15px 45px rgba(0,0,0,0.1);
+        }
+        .image-container img {
+            width: 100%;
+            display: block;
+        }
+        .content {
+            margin-top: 35px;
+            position: relative;
+            padding-left: 15px;
+            border-left: 2px solid var(--accent-color);
+        }
+        .content .chapter {
+            font-size: 11px;
+            color: #bbb;
+            letter-spacing: 3px;
+            display: block;
+            margin-bottom: 8px;
+        }
+        .content h2 {
+            font-size: 22px;
+            font-weight: 400;
+            margin: 0 0 15px 0;
+            letter-spacing: 2px;
+        }
+        .content p {
+            font-size: 15px;
+            line-height: 2;
+            color: var(--text-color);
+            text-align: justify;
+            margin: 0;
+        }
+        footer {
+            padding: 80px 0 40px;
+            text-align: center;
+            font-size: 11px;
+            color: #bbb;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="cover">
+    <h1>婷婷</h1>
+    <div class="subtitle">万物静观皆自得</div>
+</div>
+
+<div class="magazine-page">
+    <div class="item">
+        <div class="image-container">
+            <img src="https://pic1.imgdb.cn/item/698aec8587851c417e220237.png" alt="婷婷-正装">
+        </div>
+        <div class="content">
+            <span class="chapter">CHAPTER 01</span>
+            <h2>知性·力量</h2>
+            <p>换上深蓝正装的婷婷，展现出一种笃定而专业的美。这不仅仅是一套西装，更是她严谨、敏锐内心的写照，在现代生活的快节奏中，她总能如此从容地把握分寸。</p>
+        </div>
+    </div>
+
+    <div class="item">
+        <div class="image-container">
+            <img src="https://pic1.imgdb.cn/item/698aec8487851c417e220235.jpg" alt="婷婷-深紫">
+        </div>
+        <div class="content">
+            <span class="chapter">CHAPTER 02</span>
+            <h2>沉静·如诗</h2>
+            <p>深紫色的绸缎衬托着婷婷温婉的面庞，仿佛一段沉淀在时光里的诗。她举手投足间的安静力量，让人感受到茶艺师特有的那份克制与优雅，不张扬，却韵味悠长。</p>
+        </div>
+    </div>
+
+    <div class="item">
+        <div class="image-container">
+            <img src="https://pic1.imgdb.cn/item/698aec8487851c417e220233.jpg" alt="婷婷-新绿">
+        </div>
+        <div class="content">
+            <span class="chapter">CHAPTER 03</span>
+            <h2>灵动·清新</h2>
+            <p>这一抹新绿，让婷婷看起来像是步入了江南的春天。绿衣映衬着她的清澈眼眸，那是生命最本真的色彩，也是她追求自然、纯粹生活态度的最好表达。</p>
+        </div>
+    </div>
+
+    <div class="item">
+        <div class="image-container">
+            <img src="https://pic1.imgdb.cn/item/698aec8487851c417e220232.jpg" alt="婷婷-浅紫">
+        </div>
+        <div class="content">
+            <span class="chapter">CHAPTER 04</span>
+            <h2>恬淡·优雅</h2>
+            <p>在浅紫色的柔光里，婷婷的形象愈发温柔。这是一种不需要过度雕琢的美，像晨间的一缕薄雾，恬静而梦幻，展示了她内心深处最柔软的一面。</p>
+        </div>
+    </div>
+
+    <div class="item">
+        <div class="image-container">
+            <img src="https://pic1.imgdb.cn/item/698aec8487851c417e220236.jpg" alt="婷婷-米白">
+        </div>
+        <div class="content">
+            <span class="chapter">CHAPTER 05</span>
+            <h2>本真·致远</h2>
+            <p>回归米白的纯粹，这时的婷婷最接近她最真实的状态。素雅的服饰与她宁静的气息合而为一，宁静致远，如同一杯回甘悠长的清茶，让人久久难忘。</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    - 2026 TING TING PERSONAL IMAGE PORTFOLIO -<br>愿美好的时光在此定格
+</footer>
+
+</body>
+</html>
